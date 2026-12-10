@@ -31,11 +31,15 @@ What started as a simple, no-frills workflow quickly spiraled into developing a 
 See Twinkle in action:
 
 ### With Background
+
 https://github.com/user-attachments/assets/4e5d1abc-da7b-4397-8ec0-7a52a3d29d67
+
 [Open original MP4](https://github.com/DataFix-B-V/n8n-nodes-twinkle/blob/main/media/video_withbackground.mp4)
 
 ### Without Background
+
 https://github.com/user-attachments/assets/ba748f47-12f8-4c9e-bcbc-90f178df779d
+
 [Open original MP4](https://github.com/DataFix-B-V/n8n-nodes-twinkle/blob/main/media/video_withoutbackground.mp4)
 
 ## Table of Contents
