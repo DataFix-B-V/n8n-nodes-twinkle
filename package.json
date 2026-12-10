@@ -1,6 +1,6 @@
 {
     "name": "@datafix/n8n-nodes-twinkle",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Bring festive cheer to your n8n workflows with customizable Christmas decorations, animated lights, sparkling baubles, candles, and ornaments.",
     "license": "MIT",
     "homepage": "https://github.com/DataFix-B-V/n8n-nodes-twinkle",
@@ -15,15 +15,15 @@
         "type": "git",
         "url": "https://github.com/DataFix-B-V/n8n-nodes-twinkle"
     },
-   "scripts": {
-		"build": "n8n-node build",
-		"build:watch": "tsc --watch",
-		"dev": "n8n-node dev",
-		"lint": "n8n-node lint",
-		"lint:fix": "n8n-node lint --fix",
-		"release": "n8n-node release",
-		"prepublishOnly": "n8n-node prerelease"
-	},
+    "scripts": {
+        "build": "n8n-node build",
+        "build:watch": "tsc --watch",
+        "dev": "n8n-node dev",
+        "lint": "n8n-node lint",
+        "lint:fix": "n8n-node lint --fix",
+        "release": "n8n-node release",
+        "prepublishOnly": "n8n-node prerelease"
+    },
     "files": [
         "dist"
     ],
