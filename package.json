@@ -1,6 +1,6 @@
 {
     "name": "@datafix/n8n-nodes-twinkle",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Bring festive cheer to your n8n workflows with customizable Christmas decorations, animated lights, sparkling baubles, candles, and ornaments.",
     "license": "MIT",
     "homepage": "https://github.com/DataFix-B-V/n8n-nodes-twinkle",
