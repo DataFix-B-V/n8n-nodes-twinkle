@@ -1,46 +1,248 @@
 # @datafix/n8n-nodes-twinkle
 
-This is an n8n community node. It lets you use _app/service name_ in your n8n workflows.
+[![npm version](https://img.shields.io/npm/v/@datafix/n8n-nodes-twinkle)](https://www.npmjs.com/package/@datafix/n8n-nodes-twinkle)
+[![npm downloads](https://img.shields.io/npm/dt/@datafix/n8n-nodes-twinkle)](https://www.npmjs.com/package/@datafix/n8n-nodes-twinkle)
+[![GitHub stars](https://img.shields.io/github/stars/DataFix-B-V/n8n-nodes-twinkle)](https://github.com/DataFix-B-V/n8n-nodes-twinkle)
+[![GitHub issues](https://img.shields.io/github/issues/DataFix-B-V/n8n-nodes-twinkle)](https://github.com/DataFix-B-V/n8n-nodes-twinkle/issues)
 
-_App/service name_ is _one or two sentences describing the service this node integrates with_.
+Twinkle is an n8n community node that brings a little Christmas magic to your workflows. Decorate your n8n canvas with colorful Christmas baubles, blinking lights, sparkling ornaments, animated candles, tree toppers and more.
+
+What started at DataFix as a simple Christmas tree inside n8n quickly spiraled into an entire custom node dedicated to spreading holiday cheer.
+
+Because not every node needs to automate something. 🎄
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/n8n-community-license/) workflow automation platform.
 
-[Installation](#installation)
-[Operations](#operations)
-[Credentials](#credentials)
-[Compatibility](#compatibility)
-[Usage](#usage)
-[Resources](#resources)
-[Version history](#version-history)
+## The n8n Chaos Tree
+
+Tell me you're a team of automation nerds without telling me you're a team of automation nerds.
+
+We built an interactive Christmas tree inside n8n!
+
+What started as a simple, no-frills workflow quickly spiraled into developing a dedicated custom node that brings festive decorations straight into the n8n canvas.
+
+See Twinkle in action:
+
+- [Watch the Chaos Tree with background](https://github.com/DataFix-B-V/n8n-nodes-twinkle/blob/main/media/video_withbackground.mp4)
+- [Watch the Chaos Tree without background](https://github.com/DataFix-B-V/n8n-nodes-twinkle/blob/main/media/video_withoutbackground.mp4)
+
+## Table of Contents
+
+- [@datafix/n8n-nodes-twinkle](#datafixn8n-nodes-twinkle)
+  - [The n8n Chaos Tree](#the-n8n-chaos-tree)
+  - [Table of Contents](#table-of-contents)
+  - [Installation](#installation)
+  - [Features](#features)
+  - [Decorations](#decorations)
+    - [Christmas Baubles](#christmas-baubles)
+    - [Christmas Lights](#christmas-lights)
+    - [Candles](#candles)
+    - [Tree Toppers](#tree-toppers)
+    - [Tree Parts](#tree-parts)
+    - [Ornaments](#ornaments)
+  - [Customization](#customization)
+    - [Colors](#colors)
+    - [Animation Intervals](#animation-intervals)
+    - [Expressions](#expressions)
+  - [Workflow Connections](#workflow-connections)
+  - [Usage](#usage)
+  - [Resources](#resources)
+  - [About DataFix](#about-datafix)
 
 ## Installation
 
 Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation.
 
-## Operations
+To install Twinkle on an n8n instance that supports installation of this community package:
 
-_List the operations supported by your node._
+1. Open your n8n instance.
+2. Navigate to **Settings > Community Nodes**.
+3. Select **Install**.
+4. Enter the following package name: `@datafix/n8n-nodes-twinkle`.
+5. Confirm the installation.
 
-## Credentials
+Once installed, search for **Twinkle** in the node picker.
 
-_If users need to authenticate with the app/service, provide details here. You should include prerequisites (such as signing up with the service), available authentication methods, and how to set them up._
+## Features
 
-## Compatibility
+- Customizable Christmas decorations directly on the n8n canvas.
+- Multiple decoration types, colors and animation states.
+- Configurable animation intervals.
+- Animated SVG icons.
+- Independently configurable input and output connections.
+- Item passthrough without modifying incoming data.
+- Purely decorative nodes without workflow connections.
+- No credentials or external services required.
 
-_State the minimum n8n version, as well as which versions you test against. You can also include any known version incompatibility issues._
+## Decorations
+
+### Christmas Baubles
+
+Colorful Christmas baubles available in three states:
+
+| State | Description |
+| --- | --- |
+| On | A classic, brightly colored Christmas bauble. |
+| Off | A darkened Christmas bauble. |
+| Animated | A sparkling Christmas bauble. |
+
+### Christmas Lights
+
+Traditional Christmas lights available in three states:
+
+| State | Description |
+| --- | --- |
+| On | Permanently illuminated. |
+| Off | Switched off. |
+| Animated | Blinking at a configurable interval. |
+
+### Candles
+
+Christmas candles with animated flames and a golden candle holder.
+
+| State | Description |
+| --- | --- |
+| On | An animated, flickering flame. |
+| Off | An extinguished candle. |
+
+The flame animation interval can be customized.
+
+### Tree Toppers
+
+Finish your Christmas tree with one of the available tree toppers:
+
+- Christmas Star
+- n8n Logo
+- Classic n8n Logo
+- DataFix Logo
+- DataFix Logo (Winking)
+
+The Christmas Star and both n8n logos support On, Off and Animated states.
+
+### Tree Parts
+
+Build your own Christmas tree using individual tree parts:
+
+- Tree Tip
+- Left Branch
+- Center Branch
+- Right Branch
+- Trunk
+
+Combine and arrange these elements to create a Christmas tree of any shape or size.
+
+### Ornaments
+
+Add some extra festive detail with a selection of Christmas ornaments:
+
+- Candy Cane
+- Christmas Stocking
+- Gift
+- Gingerbread Man
+- Golden Bell
+- Snowflake
+
+## Customization
+
+### Colors
+
+Christmas baubles and lights are available in the following colors:
+
+- Red
+- Green
+- Blue
+- Gold
+- Silver
+- Purple
+- Pink
+- White
+
+### Animation Intervals
+
+Supported decorations can be animated using the following intervals:
+
+| Milliseconds | Seconds |
+| --- | --- |
+| 100 ms | 0.1 s |
+| 250 ms | 0.25 s |
+| 500 ms | 0.5 s |
+| 750 ms | 0.75 s |
+| 1000 ms | 1 s |
+| 1500 ms | 1.5 s |
+| 2000 ms | 2 s |
+| 3000 ms | 3 s |
+| 4000 ms | 4 s |
+| 5000 ms | 5 s |
+
+### Expressions
+
+Supported decoration parameters can be configured using expressions.
+
+> [!NOTE]
+> Dropdown expressions only support values defined within the Twinkle node.
+> Custom values, such as unsupported colors or animation intervals, are not supported.
+> Referencing execution data from other nodes is not supported when determining the appearance of a decoration.
+
+## Workflow Connections
+
+By default, Twinkle is purely decorative and has no input or output connections.
+
+Both connections can be enabled independently using the **Enable Input** and **Enable Output** toggles.
+
+| Enable Input | Enable Output | Behavior |
+| --- | --- | --- |
+| Disabled | Disabled | Purely decorative. |
+| Enabled | Disabled | Receives items without forwarding them. |
+| Disabled | Enabled | Produces no items. |
+| Enabled | Enabled | Passes incoming items through unchanged. |
+
+When both connections are enabled, Twinkle acts as a simple passthrough node, preserving incoming item data without performing any transformations.
+
+This allows you to incorporate Christmas decorations directly into functional workflows without modifying the data passing through them.
 
 ## Usage
 
-_This is an optional section. Use it to help users with any difficult or confusing aspects of the node._
+1. Add a Twinkle node to your workflow.
+2. Select your preferred decoration type.
+3. Customize its color, state and animation interval where available.
+4. Enable input and output connections if needed.
+5. Position the decoration on your workflow canvas.
+6. Repeat until your workflow is sufficiently festive.
 
-_By the time users are looking for community nodes, they probably already know n8n basics. But if you expect new users, you can link to the [Try it out](https://docs.n8n.io/try-it-out/) documentation to help them get started._
+Build a traditional Christmas tree, decorate an existing workflow, or create your own completely chaotic Christmas masterpiece.
+
+The only limit is your imagination and the size of your n8n canvas.
 
 ## Resources
 
-* [n8n community nodes documentation](https://docs.n8n.io/integrations/#community-nodes)
-* _Link to app/service documentation._
+- [DataFix](https://datafix.nl/)
+- [n8n](https://n8n.io/)
+- [n8n Community Nodes Documentation](https://docs.n8n.io/integrations/#community-nodes)
+- [n8n Community Forum](https://community.n8n.io/)
+- [GitHub Repository](https://github.com/DataFix-B-V/n8n-nodes-twinkle)
+- [npm Package](https://www.npmjs.com/package/@datafix/n8n-nodes-twinkle)
+- [Report an Issue](https://github.com/DataFix-B-V/n8n-nodes-twinkle/issues)
 
-## Version history
+## About DataFix
 
-_This is another optional section. If your node has multiple versions, include a short description of available versions and what changed, as well as any compatibility impact._
+At DataFix, we wanted to share some holiday cheer with our clients and partners all over the world, and a physical tree in the office just wasn't going to cut it.
+
+What started as a small internal Christmas project quickly became something we wanted to share with the entire n8n community.
+
+Twinkle is our way of giving something fun back to the community.
+
+We can't wait to see what you create with it!
+
+---
+
+<h2 align="center">Happy Holidays from the DataFix Team!</h2>
+
+<p align="center">
+	<a href="https://datafix.nl/">
+		<img src="https://raw.githubusercontent.com/DataFix-B-V/n8n-nodes-twinkle/main/media/datafix_winking.gif" alt="DataFix Winking Logo" width="150"/>
+	</a>
+</p>
+
+<p align="center">
+	Made with holiday spirit by <a href="https://datafix.nl/">DataFix</a>.
+</p>

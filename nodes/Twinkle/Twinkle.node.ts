@@ -8,6 +8,7 @@ import type {
 import { colors, timeIntervals } from './functions';
 
 export class Twinkle implements INodeType {
+	// eslint-disable-next-line @n8n/community-nodes/resource-operation-pattern -- Twinkle is a decorative node without conventional operations.
 	description: INodeTypeDescription = {
 		displayName: 'Twinkle',
 		name: 'twinkle',
@@ -33,6 +34,7 @@ export class Twinkle implements INodeType {
 			: "file:twinkle.svg"
 		}}`,
 		group: ['input'],
+		usableAsTool: true,
 		version: [1],
 		subtitle: '',
 		description: 'Bring festive cheer to your workflows with customizable Christmas decorations, colorful baubles, animated lights, and tree toppers.',
@@ -55,12 +57,12 @@ export class Twinkle implements INodeType {
 				noDataExpression: true,
 				default: 'bauble',
 				options: [
+					{ name: 'Candle', value: 'candle' },
 					{ name: 'Christmas Bauble', value: 'bauble' },
 					{ name: 'Christmas Light', value: 'light' },
-					{ name: 'Tree Topper', value: 'treeTopper' },
-					{ name: 'Candle', value: 'candle' },
-					{ name: 'Tree Part', value: 'treePart' },
 					{ name: 'Ornament', value: 'ornament' },
+					{ name: 'Tree Part', value: 'treePart' },
+					{ name: 'Tree Topper', value: 'treeTopper' },
 				],
 			},
 			{
@@ -71,11 +73,11 @@ export class Twinkle implements INodeType {
 				default: 'candyCane',
 				options: [
 					{ name: 'Candy Cane', value: 'candyCane' },
-					{ name: 'Gift', value: 'gift' },
-					{ name: 'Golden Bell', value: 'bell' },
-					{ name: 'Gingerbread Man', value: 'gingerbread' },
-					{ name: 'Snowflake', value: 'snowflake' },
 					{ name: 'Christmas Stocking', value: 'stocking' },
+					{ name: 'Gift', value: 'gift' },
+					{ name: 'Gingerbread Man', value: 'gingerbread' },
+					{ name: 'Golden Bell', value: 'bell' },
+					{ name: 'Snowflake', value: 'snowflake' },
 				],
 				displayOptions: {
 					show: {
@@ -175,10 +177,12 @@ export class Twinkle implements INodeType {
 				default: 'n8n',
 				options: [
 					{ name: 'Christmas Star', value: 'star' },
-					{ name: 'n8n', value: 'n8n' },
-					{ name: 'n8n (Old Logo)', value: 'n8n.old' },
 					{ name: 'DataFix', value: 'datafix' },
 					{ name: 'DataFix (Winking)', value: 'datafix.wink' },
+					// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased -- Preserve the official n8n brand name.
+					{ name: 'n8n', value: 'n8n' },
+					// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased -- Preserve the official n8n brand name.
+					{ name: 'n8n (Old Logo)', value: 'n8n.old' },
 				],
 				displayOptions: {
 					show: {
@@ -209,10 +213,10 @@ export class Twinkle implements INodeType {
 				type: 'options',
 				default: 'branchCenter',
 				options: [
-					{ name: 'Tree Tip', value: 'tip' },
-					{ name: 'Left Branch', value: 'branchLeft' },
 					{ name: 'Center Branch', value: 'branchCenter' },
+					{ name: 'Left Branch', value: 'branchLeft' },
 					{ name: 'Right Branch', value: 'branchRight' },
+					{ name: 'Tree Tip', value: 'tip' },
 					{ name: 'Trunk', value: 'trunk' },
 				],
 				displayOptions: {
