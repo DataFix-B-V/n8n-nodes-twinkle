@@ -12,6 +12,13 @@ What started at DataFix as a simple Christmas tree inside n8n quickly spiraled i
 Because not every node needs to automate something. 🎄
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/n8n-community-license/) workflow automation platform.
+<h2 align="center">Happy Holidays from the <a href="https://datafix.nl/">DataFix Team</a>!</h2>
+
+<p align="center">
+	<a href="https://datafix.nl/">
+		<img src="https://raw.githubusercontent.com/DataFix-B-V/n8n-nodes-twinkle/main/media/datafix_winking.gif" alt="DataFix Winking Logo" width="150"/>
+	</a>
+</p>
 
 ## The n8n Chaos Tree
 
@@ -23,13 +30,24 @@ What started as a simple, no-frills workflow quickly spiraled into developing a 
 
 See Twinkle in action:
 
-- [Watch the Chaos Tree with background](https://github.com/DataFix-B-V/n8n-nodes-twinkle/blob/main/media/video_withbackground.mp4)
-- [Watch the Chaos Tree without background](https://github.com/DataFix-B-V/n8n-nodes-twinkle/blob/main/media/video_withoutbackground.mp4)
+### With Background
+
+<!-- Upload video_withbackground.mp4 here using the GitHub README web editor. Leave the generated attachment URL on its own line. -->
+
+[Open original MP4](https://github.com/DataFix-B-V/n8n-nodes-twinkle/blob/main/media/video_withbackground.mp4)
+
+### Without Background
+
+<!-- Upload video_withoutbackground.mp4 here using the GitHub README web editor. Leave the generated attachment URL on its own line. -->
+
+[Open original MP4](https://github.com/DataFix-B-V/n8n-nodes-twinkle/blob/main/media/video_withoutbackground.mp4)
 
 ## Table of Contents
 
 - [@datafix/n8n-nodes-twinkle](#datafixn8n-nodes-twinkle)
   - [The n8n Chaos Tree](#the-n8n-chaos-tree)
+    - [With Background](#with-background)
+    - [Without Background](#without-background)
   - [Table of Contents](#table-of-contents)
   - [Installation](#installation)
   - [Features](#features)
@@ -234,14 +252,6 @@ Twinkle is our way of giving something fun back to the community.
 We can't wait to see what you create with it!
 
 ---
-
-<h2 align="center">Happy Holidays from the DataFix Team!</h2>
-
-<p align="center">
-	<a href="https://datafix.nl/">
-		<img src="https://raw.githubusercontent.com/DataFix-B-V/n8n-nodes-twinkle/main/media/datafix_winking.gif" alt="DataFix Winking Logo" width="150"/>
-	</a>
-</p>
 
 <p align="center">
 	Made with holiday spirit by <a href="https://datafix.nl/">DataFix</a>.
