@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 0 48 64">
+	<defs>
+		<radialGradient id="glow">
+			<stop offset="0%" stop-color="#ec4899" stop-opacity="0.85"/>
+			<stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+		</radialGradient>
+
+		<radialGradient id="glass" cx="30%" cy="25%" r="80%">
+			<stop offset="0%" stop-color="#ffffff"/>
+			<stop offset="35%" stop-color="#ec4899"/>
+			<stop offset="80%" stop-color="#ec4899"/>
+			<stop offset="100%" stop-color="#000000"/>
+		</radialGradient>
+
+		<linearGradient id="socket">
+			<stop offset="0%" stop-color="#193b2b"/>
+			<stop offset="40%" stop-color="#527e60"/>
+			<stop offset="100%" stop-color="#142e20"/>
+		</linearGradient>
+	</defs>
+
+	<!-- Wire -->
+	<path d="M32 54 V58 Q32 62 39 62 H48"
+		fill="none" stroke="#244b34" stroke-width="4" stroke-linecap="round"/>
+
+	<!-- Glow -->
+	<ellipse cx="32" cy="24" rx="24" ry="25" fill="url(#glow)" opacity="0">
+		<animate attributeName="opacity"
+			values="0;1"
+			keyTimes="0;0.5"
+			calcMode="discrete"
+			dur="4000ms"
+			repeatCount="indefinite"/>
+	</ellipse>
+
+	<!-- Colored glass -->
+	<path d="M32 3 C38 10 46 20 46 29 C46 37 41 42 38 44 H26 C23 42 18 37 18 29 C18 20 26 10 32 3 Z"
+		fill="url(#glass)"/>
+
+	<!-- Darkened glass when switched off -->
+	<path d="M32 3 C38 10 46 20 46 29 C46 37 41 42 38 44 H26 C23 42 18 37 18 29 C18 20 26 10 32 3 Z"
+		fill="#000000" opacity="0.65">
+		<animate attributeName="opacity"
+			values="0.65;0"
+			keyTimes="0;0.5"
+			calcMode="discrete"
+			dur="4000ms"
+			repeatCount="indefinite"/>
+	</path>
+
+	<!-- Glass reflection -->
+	<path d="M28 12 Q20 25 24 32"
+		fill="none" stroke="#ffffff" stroke-width="3"
+		stroke-linecap="round" opacity="0.45"/>
+
+	<!-- Socket -->
+	<rect x="21" y="41" width="22" height="5" rx="2" fill="#42694e"/>
+	<rect x="23" y="45" width="18" height="12" rx="2" fill="url(#socket)"/>
+
+	<!-- Socket ribs -->
+	<path d="M27 47 V54 M32 47 V54 M37 47 V54"
+		stroke="#193b2b" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 64 64">
+	<defs><linearGradient id="cookie" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#e1ab64"/><stop offset=".5" stop-color="#b9763e"/><stop offset="1" stop-color="#905020"/></linearGradient></defs>
+	<path d="M23 22C15 15 20 4 32 4S49 15 41 22L54 29Q60 34 55 39Q52 42 47 39L40 34L41 43L47 53Q51 61 43 62Q39 63 35 56L32 51L29 56Q25 63 21 62Q13 61 17 53L23 43L24 34L17 39Q12 42 9 39Q4 34 10 29Z" fill="url(#cookie)" stroke="#754018" stroke-width="1.5" stroke-linejoin="round"/>
+	<g fill="#fff7e6"><circle cx="27" cy="14" r="1.8"/><circle cx="37" cy="14" r="1.8"/><path d="M27 19Q32 24 37 19" fill="none" stroke="#fff7e6" stroke-width="1.8" stroke-linecap="round"/></g><path d="M12 30l5 8M52 30l-5 8M19 54l8 3M45 54l-8 3" fill="none" stroke="#fff7e6" stroke-width="2.3" stroke-linecap="round"/><path d="M25 24L32 28L39 24V32L32 29L25 32Z" fill="#d72b3d" stroke="#a11f2c" stroke-width=".7"/><g fill="#397d43" stroke="#fff4de" stroke-width=".8"><circle cx="32" cy="37" r="2.5"/><circle cx="32" cy="44" r="2.5"/></g>
+</svg>

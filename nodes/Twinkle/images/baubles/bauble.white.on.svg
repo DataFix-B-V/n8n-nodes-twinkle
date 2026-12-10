@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+	<defs>
+		<radialGradient id="glass" cx="30%" cy="25%" r="80%">
+			<stop offset="0%" stop-color="#ffffff"/>
+			<stop offset="30%" stop-color="#ffffff"/>
+			<stop offset="75%" stop-color="#ffffff"/>
+			<stop offset="100%" stop-color="#000000"/>
+		</radialGradient>
+
+		<linearGradient id="gold">
+			<stop offset="0%" stop-color="#997326"/>
+			<stop offset="50%" stop-color="#ffe9a3"/>
+			<stop offset="100%" stop-color="#997326"/>
+		</linearGradient>
+	</defs>
+
+	<!-- Hanging ring -->
+	<circle cx="32" cy="6" r="4"
+		fill="none" stroke="#c9a34e" stroke-width="2"/>
+
+	<!-- Golden cap -->
+	<rect x="25" y="9" width="14" height="9"
+		rx="2" fill="url(#gold)"/>
+
+	<!-- Colored glass -->
+	<circle cx="32" cy="38" r="23" fill="url(#glass)"/>
+
+	<!-- Darkened glass -->
+	<circle cx="32" cy="38" r="23"
+		fill="#000000" opacity="0"/>
+
+	<!-- Glass reflection -->
+	<ellipse cx="22" cy="26" rx="5" ry="9"
+		transform="rotate(35 22 26)"
+		fill="#ffffff" opacity="0.35"/>
+
+	
+</svg>

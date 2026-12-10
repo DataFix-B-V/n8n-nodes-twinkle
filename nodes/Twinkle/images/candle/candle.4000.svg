@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 0 40 64">
+	<defs>
+		<linearGradient id="wax">
+			<stop offset="0%" stop-color="#c9b58e"/>
+			<stop offset="40%" stop-color="#fff5df"/>
+			<stop offset="100%" stop-color="#d9c6a0"/>
+		</linearGradient>
+
+		<linearGradient id="flame" x1="0%" y1="0%" x2="0%" y2="100%">
+			<stop offset="0%" stop-color="#ff9800"/>
+			<stop offset="60%" stop-color="#ffcc33"/>
+			<stop offset="100%" stop-color="#fff4b0"/>
+		</linearGradient>
+
+		<radialGradient id="glow">
+			<stop offset="0%" stop-color="#ffbd45" stop-opacity="0.8"/>
+			<stop offset="100%" stop-color="#ffbd45" stop-opacity="0"/>
+		</radialGradient>
+
+		<linearGradient id="holder">
+			<stop offset="0%" stop-color="#8c651c"/>
+			<stop offset="50%" stop-color="#ffe4a0"/>
+			<stop offset="100%" stop-color="#9c7020"/>
+		</linearGradient>
+	</defs>
+
+	<!-- Animated glow -->
+	<ellipse cx="32" cy="15" rx="20" ry="20" fill="url(#glow)">
+		<animate attributeName="opacity"
+			values="0.5;1;0.5"
+			dur="4000ms"
+			repeatCount="indefinite"/>
+	</ellipse>
+
+	<!-- Candle body -->
+	<rect x="24" y="27" width="16" height="29" rx="2" fill="url(#wax)"/>
+	<ellipse cx="32" cy="27" rx="8" ry="3" fill="#fff5df"/>
+
+	<!-- Wax drips -->
+	<path d="M25 27 V36 Q28 40 30 36 V32 Q32 29 34 32 V34 Q37 37 39 33 V27"
+		fill="#fff8e9"/>
+
+	<!-- Wick -->
+	<path d="M32 27 V21"
+		stroke="#443326" stroke-width="2" stroke-linecap="round"/>
+
+	<!-- Animated flame -->
+	<g>
+		<animateTransform
+			attributeName="transform"
+			type="rotate"
+			values="-15 32 23;0 32 23;15 32 23;0 32 23;-15 32 23"
+			dur="4000ms"
+			repeatCount="indefinite"/>
+
+		<path d="M32 2 C34 9 40 13 40 17
+			C40 28 24 28 24 17
+			C24 11 30 7 32 2 Z"
+			fill="url(#flame)"/>
+
+		<path d="M32 12 C34 17 36 18 36 21
+			C36 26 28 26 28 21
+			C28 18 30 15 32 12 Z"
+			fill="#fff8d6"/>
+	</g>
+
+	<!-- Golden candle holder -->
+	<ellipse cx="32" cy="55" rx="14" ry="4" fill="url(#holder)"/>
+	<rect x="25" y="56" width="14" height="5" rx="2" fill="url(#holder)"/>
+	<ellipse cx="32" cy="61" rx="13" ry="2.5" fill="url(#holder)"/>
+</svg>
